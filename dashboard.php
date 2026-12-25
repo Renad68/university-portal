@@ -11,13 +11,16 @@ $student = $_SESSION['student'];
 
 // Available courses (stored in the PHP code, no database needed)
 $courses = [
-   ['code' => 'WEB101', 'name' => 'Web Applications', 'instructor' => 'Dr. Yousef', 'day' => 'Sunday',  'time' => '10:00', 'hours' => 3],
-    ['code' => 'EHK101', 'name' => 'ETHICAL HACKING', 'instructor' => 'Dr. mohamed', 'day' => 'Sunday', 'time' => '12:00',   'hours'=> 3],
-    ['code' => 'DB102',  'name' => 'Database Systems',  'instructor' => 'Dr. Ahmad',  'day' => 'Monday',  'time' => '11:00', 'hours' => 3],
-    ['code' => 'NET103', 'name' => 'Computer Networks', 'instructor' => 'Dr. Sara',   'day' => 'Tuesday', 'time' => '09:00', 'hours' => 3],
-    ['code' => 'AI104',  'name' => 'Artificial Intelligence', 'instructor' => 'Dr. Ali', 'day' => 'Wednesday', 'time' => '14:00', 'hours' => 3],
-    ['code' => 'ML105',  'name' => 'Machine Learning',  'instructor' => 'Dr. Lina',   'day' => 'Thursday',  'time' => '13:00', 'hours' => 3],
-    ['code' => 'SE106',  'name' => 'Software Engineering',  'instructor' => 'Dr. Omar',   'day' => 'Friday',  'time' => '10:00', 'hours' => 3],
+   ['code' => 'WEB101', 'name' => 'Web Applications', 'instructor' => 'Dr. Yousef Otoum', 'day' => 'Sunday',  'time' => '10:00', 'hours' => 3],
+    ['code' => 'EHK101', 'name' => 'ETHICAL HACKING', 'instructor' => 'Dr. mohamed Ahed', 'day' => 'Sunday', 'time' => '12:00',   'hours'=> 3],
+    ['code' => 'DB102',  'name' => 'Database Systems',  'instructor' => 'Dr. Ahmad Khalid',  'day' => 'Monday',  'time' => '11:00', 'hours' => 3],
+    ['code' => 'NET103', 'name' => 'Computer Networks', 'instructor' => 'Dr. Sara Emad',   'day' => 'Tuesday', 'time' => '09:00', 'hours' => 3],
+    ['code' => 'AI104',  'name' => 'Artificial Intelligence', 'instructor' => 'Dr. Ali Nasser', 'day' => 'Wednesday', 'time' => '14:00', 'hours' => 3],
+    ['code' => 'ML105',  'name' => 'Machine Learning',  'instructor' => 'Dr. Lina Mohamed',   'day' => 'Thursday',  'time' => '13:00', 'hours' => 3],
+    ['code' => 'SE106',  'name' => 'Software Engineering',  'instructor' => 'Dr. Omar Hashem',   'day' => 'Friday',  'time' => '10:00', 'hours' => 3],
+    ['code' => 'ALG202',  'name' => 'Data Structure',  'instructor' => 'Dr. Noor Ibrahim',   'day' => 'Monday',  'time' => '09:00', 'hours' => 3],
+    ['code' => 'OS201',  'name' => 'Operating Systems',  'instructor' => 'Dr. Sami Zaid',   'day' => 'Wednesday',  'time' => '11:00', 'hours' => 3],
+    ['code' => 'web202',  'name' => 'Web Desigen',  'instructor' => 'Dr. Fadi Qasem',   'day' => 'Friday',  'time' => '13:00', 'hours' => 3],
 ];
 $maxHours = 15;
 
